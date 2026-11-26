@@ -4,11 +4,11 @@ An end-to-end retail data analysis project for Maison Lune's founders, evaluatin
 
 ## Key findings
 
-1. **Revenue growth:** Delivered revenue grew by [growth]% in 2024, with November 2024 reaching $146,353.02. Inventory and operational capacity should be prioritised ahead of Black Friday.
-2. **Customer retention:** Repeat buyers represent [customer share]% of customers and generate [revenue share]% of delivered revenue, providing evidence to guide customer retention investment.
+1. **Revenue growth:** Delivered revenue grew by 16.47% in 2024, with November 2024 reaching $146,353.02. Inventory and operational capacity should be prioritised ahead of Black Friday.
+2. **Customer retention:** Repeat buyers represent 30.10% of customers and generate 57.85% of delivered revenue, providing evidence to guide customer retention investment.
 3. **Product concentration:** Dresses generate approximately 44.7% of line revenue, while the Elise Wrap Dress alone accounts for 24.4%. The buying team should prioritise stock availability and reduce dependence on a single style.
 4. **Channel performance:** Web and app orders have identical median values of $184.90, despite mean values of $240.07 and $236.05 respectively. Channel investment should focus on adoption, conversion and retention rather than typical order value.
-5. **Shopping behaviour:** Sunday at 21:00 is the busiest day-hour combination, with 227 orders. Approximately [evening share]% of orders occur between 20:00 and 23:00, making evening hours a priority for promotional campaigns.
+5. **Shopping behaviour:** Sunday at 21:00 is the busiest day-hour combination, with 227 orders. Approximately 33.36% of orders occur between 20:00 and 23:00, making evening hours a priority for promotional campaigns.
 
 ## Charts
 
